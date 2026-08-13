@@ -1,4 +1,4 @@
--the autosplitter's not perfect, so if you wish to edit it yourself, my immediate recommendation would be to use dnspyex (assuming you don't have it or anything similar downloaded already lol)
+-the autosplitter's not perfect, so if you wish to edit it yourself, my immediate recommendation would be to edit it in something like dnspyex
 
 -i added actual lobby split code, but i haven't once tested it and i don't really feel like doing that anyways lol
 
