@@ -1,40 +1,19 @@
+copy noesis to your livesplit components folder, and then copy everything in managed to ..\The Glitched Attraction_Data\Managed in your game folder
 
+the autosplitter's not perfect, so if you wish to edit it yourself, my immediate recommendation would be to use dnspyex (assuming you don't have it or anything similar downloaded already lol)
 
-::: HOW TO INSTALL :::
-
-
-- Open config.json in notepad/other text editor
-Edit the two fields to have the correct paths for the game .exe, and the livesplit .exe. Ensure the quotes are correct.
-REPLACE ALL BACKSLASHES WITH FORWARD SLASHES.
-
-- Run TGAAutoSplitInjector.exe
-It should copy the files needed, and patch the game assembly. It should tell you any errors if they happen.
-
-- Open LiveSplit, and edit the layout.
-Add a new component, in Control > LiveSplit Server
-
-
-::: HOW TO USE :::
-
-
-- Open LiveSplit, right click and go Control > Start Server
-- Open the game.
-- Enjoy!
-
-You can tell if the autosplitter installed correctly by checking the top left of the screen in the main menu - it should have some text saying the autosplitter version.
-If the text reads "AUTOSPLITTER NOT STARTED - LIVESPLIT NOT RUNNING!" then LiveSplit wasn't running when you opened the game, or the server wasn't started.
-
-The program will :
-- Start the timer when you first move.
-- Go to the next split when the door closes at the end of "Nightmares".
-- Go to the next split when the door closes at the end of "Toys".
-- Go to the next split when the cutscene starts at the end of "Cursed".
-- Go to the next split when Scoop Mode activates at the end of "Funtimes".
-- Go to the next split when interacting with the ladder at the end of "Ennard".
-- Go to the next split when entering the basement at the end of "Back Alley".
-- Go to the next split when activating the final cutscene.
-- Resets the timer when in the main menu.
+scroll down if you want a few notes about the autosplitter's code
 
 
 
 
+
+
+
+
+
+-i added actual lobby split code, but i haven't once tested it and i don't really feel like doing that anyways lol
+
+-the first split doesn't work correctly in livesplit game time until the timer has been paused at least once, hence why starttimer pauses and then immediately unpauses in IGT mode
+
+-the player_fadeinforcinematics alpha check is essentially placeholder code because i can't think of a way to make the timer unpause right as the elevator crash cutscene shows up on screen
